@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">JAVASCRIPT ASSIGNMENT 05</p>
+      <h1>Student Management System</h1>
+      <p>Manage student records using JavaScript objects, arrays and array methods.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="summary-grid" aria-label="Student summary">
+      <article class="summary-card">
+        <span class="summary-label">Total Students</span>
+        <strong id="totalStudents">0</strong>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Active Students</span>
+        <strong id="activeStudents">0</strong>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Average Marks</span>
+        <strong id="averageMarks">0</strong>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OPERATION 1</p>
+          <h2>All Student Records</h2>
+        </div>
+        <span class="count" id="recordCount">0 records</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th><th>Name</th><th>Email</th><th>Course</th>
+              <th>Marks</th><th>City</th><th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="studentsTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="operations-grid">
+      <article class="panel operation-card">
+        <p class="eyebrow">OPERATION 2 · map()</p>
+        <h2>Name, Email & Course</h2>
+        <p class="description">Displays selected student details using <code>map()</code>.</p>
+        <button type="button" id="showBasic">Show Details</button>
+        <div class="result" id="basicResult"><p class="hint">Click the button to display results.</p></div>
+      </article>
+
+      <article class="panel operation-card">
+        <p class="eyebrow">OPERATION 3 · filter()</p>
+        <h2>MERN Stack Students</h2>
+        <p class="description">Filters students enrolled in the MERN Stack course.</p>
+        <button type="button" id="showMern">Show MERN Students</button>
+        <div class="result" id="mernResult"><p class="hint">Click the button to display results.</p></div>
+      </article>
+
+      <article class="panel operation-card">
+        <p class="eyebrow">OPERATION 4 · filter()</p>
+        <h2>Students Scoring Above 75</h2>
+        <p class="description">Displays students who scored more than 75 marks.</p>
+        <button type="button" id="showAbove75">Show Students</button>
+        <div class="result" id="above75Result"><p class="hint">Click the button to display results.</p></div>
+      </article>
+
+      <article class="panel operation-card">
+        <p class="eyebrow">OPERATION 5 · find()</p>
+        <h2>Find Student by ID</h2>
+        <p class="description">Finds the student whose ID is 3 using <code>find()</code>.</p>
+        <button type="button" id="findStudent">Find Student (ID: 3)</button>
+        <div class="result" id="findResult"><p class="hint">Click the button to display results.</p></div>
+      </article>
+
+      <article class="panel operation-card">
+        <p class="eyebrow">OPERATION 6 · sort()</p>
+        <h2>Marks: Highest to Lowest</h2>
+        <p class="description">Sorts students by marks in descending order.</p>
+        <button type="button" id="sortStudents">Sort by Marks</button>
+        <div class="result" id="sortResult"><p class="hint">Click the button to display results.</p></div>
+      </article>
+
+      <article class="panel operation-card">
+        <p class="eyebrow">OPERATION 7 · map()</p>
+        <h2>Names in Uppercase</h2>
+        <p class="description">Converts every student name to uppercase using <code>map()</code>.</p>
+        <button type="button" id="uppercaseNames">Show Uppercase Names</button>
+        <div class="result" id="uppercaseResult"><p class="hint">Click the button to display results.</p></div>
+      </article>
+    </section>
+    <footer>Student Management System · Built with HTML, CSS and JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
